@@ -302,6 +302,51 @@ footer p {
 .divisi-link:hover {
   transform: translateY(-5px);
   }
+  /* GALERI LDKS */
+.ldks-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.ldks-item {
+  background: var(--green2);
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.ldks-item:hover {
+  transform: translateY(-5px);
+}
+
+.ldks-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.ldks-item p {
+  color: var(--cream);
+  padding: 14px;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  .ldks-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .ldks-item img {
+    height: 230px;
+  }
+}
 </style>
 </head>
 
@@ -455,22 +500,22 @@ footer p {
   <<div class="ldks-gallery">
 
   <div class="ldks-item">
-    <img src="assets/galeri/ldks-01.webp" alt="Materi kepemimpinan dan amanah">
+    <img src="assets/galeri/952265227_18119010557325928_7803731604256904604_n.webp" alt="Materi kepemimpinan dan amanah">
     <p>Materi Kepemimpinan dan Amanah</p>
   </div>
 
   <div class="ldks-item">
-    <img src="assets/galeri/ldks-02.webp" alt="Leadership dalam Pendidikan Islam">
+    <img src="assets/galeri/950730778_18119010575325928_6627013556871542827_n.webp" alt="Leadership dalam Pendidikan Islam">
     <p>Leadership dalam Perspektif Pendidikan Islam</p>
   </div>
 
   <div class="ldks-item">
-    <img src="assets/galeri/ldks-03.webp" alt="Dinamika kepemimpinan santri">
+    <img src="assets/galeri/948591023_18119010542325928_4736067078943662286_n.webp" alt="Dinamika kepemimpinan santri">
     <p>Dinamika Kepemimpinan Santri</p>
   </div>
 
   <div class="ldks-item">
-    <img src="assets/galeri/ldks-04.webp" alt="Kebersamaan pengurus OSMA">
+    <img src="assets/galeri/947987763_18119010590325928_1127688448473146845_n.webp" alt="Kebersamaan pengurus OSMA">
     <p>Kebersamaan Pengurus OSMA</p>
   </div>
 
