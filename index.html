@@ -86,16 +86,8 @@ nav {
 
 .hero {
   background:
-    linear-gradient(
-      rgba(37,45,34,.78),
-      rgba(37,45,34,.88)
-    ),
-    url('assets/Pondok.jpg');
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
+    linear-gradient(rgba(37,45,34,.91),rgba(37,45,34,.95)),
+    repeating-linear-gradient(45deg,transparent,transparent 20px,#c5a34b 21px,#c5a34b 22px);
   color: white;
   text-align: center;
   padding: 105px 7%;
@@ -200,18 +192,9 @@ section {
 }
 
 .dark-section {
-  #pengurus {
-  background:
-    linear-gradient(
-      rgba(37,45,34,.82),
-      rgba(37,45,34,.90)
-    ),
-    url('assets/kaligrafi.png');
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  }
+  background: var(--green);
+  color: white;
+}
 
 .dark-section .section-title h2 {
   color: var(--gold);
@@ -267,7 +250,7 @@ footer p {
   margin-top: 8px;
 }
 
-@media(max-width:768px) {
+@media(max-width:700px) {
   nav {
     padding: 13px 5%;
   }
@@ -301,116 +284,6 @@ footer p {
     padding: 60px 6%;
   }
 }
-
-.divisi-link {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-  transition: 0.3s ease;
-}
-
-.divisi-link b {
-  display: inline-block;
-  margin-top: 12px;
-  color: var(--gold);
-  font-size: 14px;
-}
-
-.divisi-link:hover {
-  transform: translateY(-5px);
-  }
-  /* GALERI LDKS */
-.ldks-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  margin-top: 30px;
-}
-
-.ldks-item {
-  background: var(--green2);
-  border: 1px solid var(--gold);
-  border-radius: 14px;
-  overflow: hidden;
-  transition: 0.3s ease;
-}
-
-.ldks-item:hover {
-  transform: translateY(-5px);
-}
-
-.ldks-item img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-}
-
-.ldks-item p {
-  color: var(--cream);
-  padding: 14px;
-  margin: 0;
-  text-align: center;
-  font-size: 14px;
-}
-
-/* Tampilan HP */
-@media (max-width: 600px) {
-  .ldks-gallery {
-    grid-template-columns: 1fr;
-  }
-
-  .ldks-item img {
-    height: 230px;
-  }
-}
-
-/* MOTTO OSMA DAN DIVISI */
-.motto-box {
-  background: var(--green);
-  border: 1px solid var(--gold);
-  border-left: 4px solid var(--gold);
-  border-radius: 14px;
-  padding: 28px 22px;
-  margin: 35px auto;
-  text-align: center;
-  max-width: 850px;
-  box-shadow: 0 5px 18px rgba(0,0,0,0.12);
-}
-
-.motto-label {
-  color: var(--gold);
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 3px;
-  margin-bottom: 14px;
-}
-
-.motto-box blockquote {
-  color: var(--cream);
-  font-size: 21px;
-  font-style: italic;
-  line-height: 1.7;
-  margin: 0;
-}
-
-.motto-box .motto-divider {
-  width: 45px;
-  height: 2px;
-  background: var(--gold);
-  margin: 18px auto 0;
-}
-
-@media (max-width: 600px) {
-  .motto-box {
-    padding: 23px 17px;
-  }
-
-  .motto-box blockquote {
-    font-size: 17px;
-  }
-  }
-  
 </style>
 </head>
 
@@ -419,7 +292,7 @@ footer p {
 <nav>
   <a href="#home" class="logo">
     OSMA
-    <small>ORGANISASI SANTRI MA'HAD ALWAFA</small>
+    <small>ORGANISASI SANTRI</small>
   </a>
 
   <button class="menu-btn" onclick="toggleMenu()">☰</button>
@@ -429,6 +302,7 @@ footer p {
     <a href="#profil" onclick="closeMenu()">Profil</a>
     <a href="#pengurus" onclick="closeMenu()">Pengurus</a>
     <a href="#divisi" onclick="closeMenu()">Divisi</a>
+    <a href="#program" onclick="closeMenu()">Program</a>
     <a href="#galeri" onclick="closeMenu()">Galeri</a>
   </div>
 </nav>
@@ -468,12 +342,12 @@ footer p {
       <h3>Misi</h3>
       <p>
 <ol class="misi-list">
-  <li>Menumbuhkan kesadaran beribadah dan mengamalkan nilai-nilai Islam dalam kehidupan sehari-hari.</li>
-  <li>Meningkatkan kedisiplinan, tanggung jawab, dan kemandirian seluruh santri.</li>
-  <li>Mengembangkan kemampuan berbahasa dan membangun lingkungan pesantren yang komunikatif.</li>
-  <li>Menciptakan lingkungan pesantren yang bersih, sehat, aman, dan nyaman.</li>
-  <li>Menyelenggarakan kegiatan yang edukatif, kreatif, dan membangun potensi santri.</li>
-  <li>Mempererat ukhuwah Islamiyah serta menumbuhkan jiwa kepemimpinan dan kerja sama.</li>
+  <li>1.Menumbuhkan kesadaran beribadah dan mengamalkan nilai-nilai Islam dalam kehidupan sehari-hari.</li>
+  <li>2.Meningkatkan kedisiplinan, tanggung jawab, dan kemandirian seluruh santri.</li>
+  <li>3.Mengembangkan kemampuan berbahasa dan membangun lingkungan pesantren yang komunikatif.</li>
+  <li>4.Menciptakan lingkungan pesantren yang bersih, sehat, aman, dan nyaman.</li>
+  <li>5.Menyelenggarakan kegiatan yang edukatif, kreatif, dan membangun potensi santri.</li>
+  <li>6.Mempererat ukhuwah Islamiyah serta menumbuhkan jiwa kepemimpinan dan kerja sama.</li>
 </ol>
 </p>
     </div>
@@ -490,7 +364,7 @@ footer p {
 
   <div class="card" style="background:#354332;color:white;margin-bottom:25px">
     <div class="symbol">♔</div>
-    <h3 style="color:#D6B85D">KEPENGURUSAN PERIODE 2026-2027</h3>
+    <h3 style="color:#D6B85D">DIVISI INTI</h3>
     <div class="gold-line"></div>
     <h3 style="color:white">Nur Raihan Setiawan</h3>
     <p>Ketua</p>
@@ -499,65 +373,98 @@ footer p {
     <p>Sekretaris</p>
   </div>
 
-<div class="motto-box">
-  <div class="motto-label">MOTTO OSMA</div>
-  <blockquote>
-    Menjadi Teladan dalam Akhlak, Amanah dalam Kepemimpinan,
-    dan Ikhlas dalam Pengabdian.
-  </blockquote>
-  <div class="motto-divider"></div>
-</div>
+  <div class="grid">
 
+    <div class="card">
+      <div class="symbol">☪</div>
+      <h3>Divisi Ibadah</h3>
+      <p><b>Ketua</b></p>
+      <p>Ahmad Faruq Mustafa</p>
+      <br>
+      <p><b>Anggota</b></p>
+      <p>Azzam Zhafron Riyadi</p>
+      <p>Dzaky Kenzie Pamungkas</p>
+      <p>Nabhan Tsaqib Albadi</p>
+      <p>Tierry Husni</p>
+      <p>Adli Bhadrika</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">ع</div>
+      <h3>Divisi Bahasa</h3>
+      <p><b>Ketua</b></p>
+      <p>Azzam Fadhlurrahman</p>
+      <br>
+      <p><b>Anggota</b></p>
+      <p>Luqman Hakim Marzka</p>
+      <p>Aufa Ahza Alfahrezi</p>
+      <p>Muhammad Sakti Wiryawan</p>
+      <p>Ammar Raditya Kamil</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">✧</div>
+      <h3>Divisi Kebersihan</h3>
+      <p><b>Ketua</b></p>
+      <p>Fakhri Fairuz Hielmy</p>
+      <br>
+      <p><b>Anggota</b></p>
+      <p>Rafa Afif Fauzi</p>
+      <p>Bintang Muhammad Fakhri</p>
+      <p>Lutfindra Alfatir</p>
+      <p>Naufal Mahdi</p>
+      <p>Muhammad Yusuf</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">✦</div>
+      <h3>Divisi Kegiatan</h3>
+      <p><b>Ketua</b></p>
+      <p>Muhammad Zidny Masanobukai Jauhari</p>
+      <br>
+      <p><b>Anggota</b></p>
+      <p>Dafa Afkar Fathin Tabrani</p>
+      <p>Barra Rumie Habibie</p>
+      <p>Ridhwan Wildan Pratama</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">⬡</div>
+      <h3>Divisi Keamanan</h3>
+      <p><b>Ketua</b></p>
+      <p>Muhammad Chiko Nugroho</p>
+      <br>
+      <p><b>Anggota</b></p>
+      <p>Andi Yoris Pratama</p>
+      <p>Fais Nurul Huda</p>
+      <p>Aditiya Prayoga</p>
+    </div>
+
+  </div>
 </section>
 
-<!-- NAVIGASI DIVISI -->
-<section class="dark-section" id="divisi">
+
+<section class="dark-section" id="program">
   <div class="section-title">
-    <h2>Jelajahi Divisi OSMA</h2>
-    <p>Kenali lebih dekat setiap divisi OSMA.</p>
+    <h2>Program Kerja</h2>
+    <p>Agenda dan kegiatan organisasi</p>
     <div class="gold-line"></div>
   </div>
 
   <div class="grid">
-
-    <a href="ibadah.html" class="card divisi-link">
-      <div class="symbol">☪</div>
-      <h3>Divisi Ibadah</h3>
-      <p>Pembinaan ibadah dan keagamaan santri.</p>
-      <b>Lihat Selengkapnya →</b>
-    </a>
-
-    <a href="bahasa.html" class="card divisi-link">
-      <div class="symbol">文</div>
-      <h3>Divisi Bahasa</h3>
-      <p>Pengembangan kemampuan berbahasa santri.</p>
-      <b>Lihat Selengkapnya →</b>
-    </a>
-
-    <a href="kebersihan.html" class="card divisi-link">
-      <div class="symbol">✧</div>
-      <h3>Divisi Kebersihan</h3>
-      <p>Menjaga kebersihan dan kenyamanan lingkungan.</p>
-      <b>Lihat Selengkapnya →</b>
-    </a>
-
-    <a href="kegiatan.html" class="card divisi-link">
-      <div class="symbol">◈</div>
-      <h3>Divisi Kegiatan</h3>
-      <p>Mengembangkan kegiatan dan kreativitas santri.</p>
-      <b>Lihat Selengkapnya →</b>
-    </a>
-
-    <a href="keamanan.html" class="card divisi-link">
-      <div class="symbol">⬡</div>
-      <h3>Divisi Keamanan</h3>
-      <p>Menjaga ketertiban dan kedisiplinan santri.</p>
-      <b>Lihat Selengkapnya →</b>
-    </a>
-
+    <div class="program">
+      <h3>Program 01</h3>
+      <p>[Nama dan deskripsi program kerja]</p>
+    </div>
+    <div class="program">
+      <h3>Program 02</h3>
+      <p>[Nama dan deskripsi program kerja]</p>
+    </div>
+    <div class="program">
+      <h3>Program 03</h3>
+      <p>[Nama dan deskripsi program kerja]</p>
+    </div>
   </div>
-</section>
-
 </section>
 
 <section id="galeri">
@@ -567,29 +474,11 @@ footer p {
     <div class="gold-line"></div>
   </div>
 
-  <<div class="ldks-gallery">
-
-  <div class="ldks-item">
-    <img src="assets/galeri/952265227_18119010557325928_7803731604256904604_n.webp" alt="Materi kepemimpinan dan amanah">
-    <p>Leadership dalam perspektif pendidikan islam </p>
+  <div class="gallery-note">
+    <p>✦</p>
+    <h3>Dokumentasi OSMA</h3>
+    <p>Foto kegiatan organisasi akan ditampilkan di sini.</p>
   </div>
-
-  <div class="ldks-item">
-    <img src="assets/galeri/950730778_18119010575325928_6627013556871542827_n.webp" alt="Leadership dalam Pendidikan Islam">
-    <p>Dinamika kepemimpinan santri</p>
-  </div>
-
-  <div class="ldks-item">
-    <img src="assets/galeri/948591023_18119010542325928_4736067078943662286_n.webp" alt="Dinamika kepemimpinan santri">
-    <p>Materi kepemimpinan dan amanah</p>
-  </div>
-
-  <div class="ldks-item">
-    <img src="assets/galeri/947987763_18119010590325928_1127688448473146845_n.webp" alt="Kebersamaan pengurus OSMA">
-    <p>Kebersamaan Pengurus OSMA</p>
-  </div>
-
-</div>
 </section>
 
 <footer>
